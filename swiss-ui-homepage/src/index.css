@@ -1,0 +1,4 @@
+/* index.css - main stylesheet for the app. Add Tailwind base, components, and utilities. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
